@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dapur Kilat — Indonesian Warung Rush</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2b1d12; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: "Trebuchet MS", system-ui, sans-serif; }
+  canvas { width: min(100vw, 177.78vh); height: auto; max-height: 96vh; background: #f7ead7; box-shadow: 0 8px 40px rgba(0,0,0,0.5); }
+  #status { color: #f2e3c6; margin-top: 8px; font-size: 15px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Dapur Kilat cooking game"></canvas>
+<p id="status" role="status">Dapur Kilat — loading…</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
